@@ -19,6 +19,12 @@ As a user,
 So that I can get inspired
 I want to see a look displayed to me
 ```
+
+```
+As a user,
+So that I can use FF on the go
+I want it to resize nicely to my phone
+```
 ```
 As a user,
 If I am not inspired by a look
