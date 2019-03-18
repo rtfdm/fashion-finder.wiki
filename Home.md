@@ -1,6 +1,6 @@
 # Fashion Finder
 
-Fashion finder is the Final Project of team RTFDM, consisting of, in no particular order:
+Fashion Finder is the Final Project of team RTFDM, consisting of, in no particular order:
 
 1. Kai Hoffman
 2. Krzysztof Balejko
