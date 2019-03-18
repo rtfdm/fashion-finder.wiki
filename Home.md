@@ -50,3 +50,14 @@ So that I can update my list of looks
 I want to be able to delete a selection.
 ```
 ## Technology stack
+
+* React
+* Firebase (hosting, storage, authentication)
+* ESLint
+* Prettier (prettifying 
+* Travis for CI/CD
+* CodeClimate
+* Parcel for compiling, minifying, transpiling, building
+* Styled Components for styling (CSS properties in JS)
+* Jest & React Testing Library (testing)
+* Husky for pre-commit hooks to catch code issues
