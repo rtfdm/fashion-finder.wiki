@@ -16,7 +16,7 @@ Fashion Finder is the Final Project of team RTFDM, consisting of, in no particul
 * Produce high-quality code that demonstrates understanding of principles and processes taught at Makers (SOLID, RESTful APIs, etc)
 * Finish the two-week project still liking each other!
 
-See [Project Goals](https://github.com/rtfdm/fashion-finder/wiki/Goals) for what we aim to achieve in terms of process.
+See [Goals](https://github.com/rtfdm/fashion-finder/wiki/Goals) for what we aim to achieve in terms of process.
 
 ## MVP
 
