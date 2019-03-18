@@ -1,4 +1,4 @@
-# Team goals
+# Team Goals
 
 * High quality code, easy to read and review
 * Good process: Always leads to good product
@@ -10,17 +10,17 @@
 * Test everything
 * Help your teammates
 
-## Personal goals
+## Personal Goals
 
 * Work with React
 * Understand React Native better
 * Finish your tickets or ask for help
 
-## Things not to do
+## What Not To Do
 
 * Mobbing configuration
 * Do not mob a tutorial
 * Afternoon standups
 * Keep to your scope: do not extend reach into other team's responsibility
-* Do not work at home on group projects
+* Do not work at home on group projects, unless you are working on a predetermined ticket and do not have a pair
 * Know when to stop and ask for help 
