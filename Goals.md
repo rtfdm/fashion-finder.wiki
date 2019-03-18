@@ -1,4 +1,4 @@
-# Team Goals
+## Team Goals
 
 * High quality code, easy to read and review
 * Good process: Always leads to good product
