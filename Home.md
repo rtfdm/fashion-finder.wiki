@@ -1,4 +1,4 @@
-# Fashion Finder
+## Fashion Finder
 
 Fashion Finder is the Final Project of team RTFDM, consisting of, in no particular order:
 
