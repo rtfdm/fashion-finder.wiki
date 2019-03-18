@@ -5,6 +5,7 @@
 * Work successfully in an Agile/XP programming environment, focusing on quality process over features.
 * Produce high-quality code that demonstrates understanding of principles and processes taught at Makers (SOLID, RESTful APIs, etc)
 * Finish the two-week project still liking each other!
+Also, see [Project Goals](https://github.com/rtfdm/fashion-finder/wiki/Goals) for what we aim to achieve in terms of process
 
 ## MVP target
 * User can see a swipe screen with a sample library of pictures
