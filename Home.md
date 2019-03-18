@@ -14,32 +14,39 @@ Also, see [Project Goals](https://github.com/rtfdm/fashion-finder/wiki/Goals) fo
 
 ## User stories
 
-`As a user,`
-`So that I can get inspired`
-`I want to see a look displayed to me`
-
+```
+As a user,
+So that I can get inspired
+I want to see a look displayed to me
+```
+```
 As a user,
 If I am not inspired by a look
 I want to be able to dismiss it and see alternatives.
-
+```
+```
 As a user,
 So that I can find out more about a look
 I can view more information on a look of my choice
-
+```
+```
 As a user,
 So that I can like a look that has been displayed
 I want to be able to add it to my list
-
+```
+```
 As a user,
 So that I can see all the looks I have been inspired by
 I want to be able to view my list
-
+```
+```
 As a user,
 So that I can own the looks I have liked
 I want to be able to purchase them
-
+```
+```
 As a user,
 So that I can update my list of looks
 I want to be able to delete a selection.
-
+```
 ## Technology stack
