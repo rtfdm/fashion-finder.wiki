@@ -6,6 +6,7 @@ Fashion Finder is the Final Project of team RTFDM, consisting of, in no particul
 2. Krzysztof Balejko
 3. Nikhil Vijayan
 4. Jiseong Park
+6. Kwaku Ankobia
 5. Ibrahim Butt 
 
 ## Project Aims
