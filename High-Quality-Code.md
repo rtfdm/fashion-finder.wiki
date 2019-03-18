@@ -1,4 +1,4 @@
-# What is high quality code?
+## What is high quality code?
 
 * DRY
 * SOLID
